@@ -1,0 +1,10 @@
+FROM python:3.11-slim
+WORKDIR /workspace
+COPY backend/fastapi_app/requirements.txt .
+# bge-m3 질문 임베딩용. 기본 torch 는 CUDA 판(수 GB)이라 CPU 판을 먼저 깐다
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
+RUN pip install --no-cache-dir -r requirements.txt
+COPY backend/ ./backend/
+COPY shared/ ./shared/
+COPY data_pipeline/data/ ./data_pipeline/data/
+CMD ["uvicorn", "backend.fastapi_app.main:app", "--host", "0.0.0.0", "--port", "8001"]

@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# 환경변수 (절대 커밋 금지)
+.env
+*.env
+
+# DB / 벡터DB
+*.sqlite3
+chroma_db/
+*.db
+
+# 분석 결과 캐시
+analysis_results.json
+*.cache
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log
+logs/
+
+.git
+node_modules
+# RAG 실험실: 수집한 논문 초록(저작권은 각 학술지)과 임베딩 캐시는 올리지 않는다
+data/rag_lab/papers.jsonl
+data/rag_lab/cache/
+# 오픈액세스여도 저널마다 재배포 조건이 달라 PDF·추출 본문은 로컬에만 둔다
+data/rag_lab/pdf/
+data/rag_lab/fulltext/
+results/rag_lab/*.json
+# 운영 검색용 로컬 ChromaDB 데이터(본문 텍스트 포함)도 올리지 않는다
+data/rag_lab/chroma/

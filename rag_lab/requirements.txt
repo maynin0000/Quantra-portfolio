@@ -1,0 +1,9 @@
+# RAG 실험실 전용 (운영 서버 requirements 와 분리)
+httpx>=0.27
+python-dotenv>=1.0
+numpy>=1.26
+kiwipiepy>=0.18
+rank-bm25>=0.2.2
+sentence-transformers>=3.0
+pytest>=8.0
+pymupdf>=1.24

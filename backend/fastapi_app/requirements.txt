@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+openai
+chromadb
+pydantic>=2.0
+python-dotenv
+redis
+sse-starlette
+numpy<2.0.0
+polars
+# 논문 검색 질문 임베딩 (bge-m3). torch 는 Dockerfile 에서 CPU 판으로 먼저 설치한다
+sentence-transformers

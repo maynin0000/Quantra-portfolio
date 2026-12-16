@@ -1,0 +1,70 @@
+{"qid": "q01", "query": "가치주 효과의 원인을 영업레버리지로 설명하는 연구", "relevant": ["W2270853903", "W3081648649"], "answerable": true, "factor": "value", "style": "term", "scope": "abstract"}
+{"qid": "q02", "query": "요즘 IT·바이오 같은 성장주가 가치주보다 수익이 더 좋다던데 한국에서 실제로 비교해 본 논문 있어?", "relevant": ["W3034981612"], "answerable": true, "factor": "value", "style": "casual", "scope": "abstract"}
+{"qid": "q03", "query": "코스피200 등가격 스트래들 수익률로 측정한 시장변동성 위험과 가치 프리미엄", "relevant": ["W3175280666"], "answerable": true, "factor": "value", "style": "term", "scope": "abstract"}
+{"qid": "q04", "query": "가치주만 계속 들고 있는 것보다 시장 국면에 따라 성장주랑 비중을 바꾸면 더 나아?", "relevant": ["W3136276304"], "answerable": true, "factor": "value", "style": "casual", "scope": "abstract"}
+{"qid": "q05", "query": "한국 주식시장 모멘텀은 최근 6개월이 아니라 7~12개월 전 중기 과거 성과에서 나온다는 연구", "relevant": ["W2810554962"], "answerable": true, "factor": "momentum", "style": "term", "scope": "abstract"}
+{"qid": "q06", "query": "같은 업종 안에서 최근에 많이 빠진 종목 사고 많이 오른 종목 팔면 돈 돼?", "relevant": ["W7247577253"], "answerable": true, "factor": "momentum", "style": "casual", "scope": "abstract"}
+{"qid": "q07", "query": "공매도 제약 지수와 모멘텀 수익의 관계: 패자 종목이 주도하는가", "relevant": ["W1534466815"], "answerable": true, "factor": "momentum", "style": "term", "scope": "abstract"}
+{"qid": "q08", "query": "모멘텀 전략에서 잉여현금흐름 높은 승자만 골라 사면 더 잘 돼?", "relevant": ["W4224602501"], "answerable": true, "factor": "momentum", "style": "casual", "scope": "abstract"}
+{"qid": "q09", "query": "배당안정화 현상을 고려한 ESG 등급과 배당수익률의 관계", "relevant": ["W7247547806"], "answerable": true, "factor": "dividend", "style": "term", "scope": "abstract"}
+{"qid": "q10", "query": "외국인 지분 많은 회사가 배당을 더 많이 줘?", "relevant": ["W7247576600", "W1905372874", "W7139033279", "W2969397040"], "answerable": true, "factor": "dividend", "style": "casual", "scope": "abstract"}
+{"qid": "q11", "query": "로그 배당-주가 비율 모형으로 본 한국 주식 장기수익률 예측력", "relevant": ["W2538518853", "W2264201915", "W2956308048"], "answerable": true, "factor": "dividend", "style": "term", "scope": "abstract"}
+{"qid": "q12", "query": "배당-주가 비율의 배당성장률 예측력: 미국·유럽 장기 연간 자료와 명목·실질 구분", "relevant": ["W1557515987"], "answerable": true, "factor": "dividend", "style": "term", "scope": "abstract"}
+{"qid": "q13", "query": "고배당 ETF랑 저배당 ETF 수익률이나 변동성이 기초지수로 번지는지 본 연구 있어?", "relevant": ["W2922109509"], "answerable": true, "factor": "dividend", "style": "casual", "scope": "abstract"}
+{"qid": "q14", "query": "유가증권시장 저변동성 이상현상의 존재와 투자전략 수익성 검증", "relevant": ["W2884462163", "W4399319777"], "answerable": true, "factor": "defensive", "style": "term", "scope": "abstract"}
+{"qid": "q15", "query": "베타 낮은 주식 사고 높은 주식 파는 BAB 전략, 한국에서도 먹혀?", "relevant": ["W2912066093", "W4409998815", "W4399319777"], "answerable": true, "factor": "defensive", "style": "casual", "scope": "abstract"}
+{"qid": "q16", "query": "기관투자자의 벤치마크 대비 성과 평가가 저변동성 이상현상의 차익거래를 막는다는 설명", "relevant": ["W2165758736"], "answerable": true, "factor": "defensive", "style": "term", "scope": "abstract"}
+{"qid": "q17", "query": "나라별로 봐도 변동성 낮은 시장이 수익이 더 좋아? 저위험 이상현상이 국가 단위에서도 나타나?", "relevant": ["W3125014708"], "answerable": true, "factor": "defensive", "style": "casual", "scope": "abstract"}
+{"qid": "q18", "query": "한국 주식시장의 총수익성(매출총이익/총자산) 프리미엄", "relevant": ["W2467322061", "W2235647139"], "answerable": true, "factor": "quality", "style": "term", "scope": "abstract"}
+{"qid": "q19", "query": "자사주 사는 회사는 발생액 이상현상이 다르게 나타나?", "relevant": ["W3171110223", "W3008838469"], "answerable": true, "factor": "quality", "style": "casual", "scope": "abstract"}
+{"qid": "q20", "query": "피오트로스키 F-스코어로 가치주를 매수·매도 집단으로 나눈 뒤 온라인 포트폴리오 전략 비교", "relevant": ["W3138794859"], "answerable": true, "factor": "quality", "style": "term", "scope": "abstract"}
+{"qid": "q21", "query": "인도 주식에서 머신러닝으로 퀄리티 점수 만들어 QMJ 팩터 짜면 효과 있어?", "relevant": ["W4413288999"], "answerable": true, "factor": "quality", "style": "casual", "scope": "abstract"}
+{"qid": "q22", "query": "공매도 차익거래와 발생액 이상현상의 상하방 비대칭성", "relevant": ["W1496887914"], "answerable": true, "factor": "quality", "style": "term", "scope": "abstract"}
+{"qid": "q23", "query": "ESG 등급 좋은 회사가 코로나 초기 폭락 때 덜 빠지고 빨리 회복했어?", "relevant": ["W7247694826"], "answerable": true, "factor": "governance", "style": "casual", "scope": "abstract"}
+{"qid": "q24", "query": "ESG 주식형 ETF의 초과수익(알파) 존재 여부", "relevant": ["W7247744000"], "answerable": true, "factor": "governance", "style": "term", "scope": "abstract"}
+{"qid": "q25", "query": "ESG 요인을 추가한 4요인 모형의 한국 주식 자산가격 설명력", "relevant": ["W7247764846", "W3184245932"], "answerable": true, "factor": "governance", "style": "term", "scope": "abstract"}
+{"qid": "q26", "query": "주주제안 들어오면 지배구조 등급이 좋아지고 주가도 올라? 스튜어드십 코드 도입 전후로", "relevant": ["W4382929767"], "answerable": true, "factor": "governance", "style": "casual", "scope": "abstract"}
+{"qid": "q27", "query": "ESG 중대성(materiality) 기반 지배구조·ESG 지표의 글로벌 주식수익률 예측력", "relevant": ["W2916618636"], "answerable": true, "factor": "governance", "style": "term", "scope": "abstract"}
+{"qid": "q28", "query": "중국 소형주 효과: 하위 30% 초소형주를 제외하면 시장·가치 요인으로 설명되는가", "relevant": ["W3139434811"], "answerable": true, "factor": "size", "style": "term", "scope": "abstract"}
+{"qid": "q29", "query": "소형주 효과가 사실 시가총액이 아니라 주가가 낮아서 생기는 거라던데?", "relevant": ["W1980986663"], "answerable": true, "factor": "size", "style": "casual", "scope": "abstract"}
+{"qid": "q30", "query": "금융위기 같은 유동성 위기 때 소형주·가치주 프리미엄 전략이 더 위험해져?", "relevant": ["W2324692253"], "answerable": true, "factor": "size", "style": "casual", "scope": "abstract"}
+{"qid": "q31", "query": "한국에서 거래량 많은 종목은 모멘텀이 마이너스로 나온다던데, 그게 1월 효과 때문은 아니야?", "relevant": ["W3081811764"], "answerable": true, "factor": "momentum", "style": "casual", "scope": "body"}
+{"qid": "q32", "query": "한국에서 실적 서프라이즈 종목 사두면 계속 오르는 거, 거래대금 적은 종목일수록 더 심해? 차이가 얼마나 돼?", "relevant": ["W2888256689"], "answerable": true, "factor": "momentum", "style": "casual", "scope": "body"}
+{"qid": "q33", "query": "일별 수익률로 추정한 3요인 알파 기반 알파 모멘텀의 수익률 변동성과 반전 위험을 가격 모멘텀과 비교", "relevant": ["W3121315787"], "answerable": true, "factor": "momentum", "style": "term", "scope": "body"}
+{"qid": "q34", "query": "중국 가치주 전략에 이동평균 매매 신호를 붙일 때 며칠짜리 이동평균이 수익이 제일 좋아?", "relevant": ["W2972967279"], "answerable": true, "factor": "value", "style": "casual", "scope": "body"}
+{"qid": "q35", "query": "산업평균 PER 앵커링과 이익발표 후 주가 표류: 적자 기업을 제외한 재검증 결과", "relevant": ["W2793074458"], "answerable": true, "factor": "value", "style": "term", "scope": "body"}
+{"qid": "q36", "query": "코스닥에서 변동성 낮은 종목 사고 높은 종목 파는 전략, 동일가중이랑 시총가중일 때 수익이 롱에서 나와 숏에서 나와?", "relevant": ["W2953861145"], "answerable": true, "factor": "defensive", "style": "casual", "scope": "body"}
+{"qid": "q37", "query": "남아공 증시 저베타 이상현상, 파마-프렌치 3요인 베타로 다시 그리면 증권시장선 기울기가 어떻게 바뀌어?", "relevant": ["W4229366084"], "answerable": true, "factor": "defensive", "style": "casual", "scope": "body"}
+{"qid": "q38", "query": "한국 고유변동성 퍼즐: 비동시적 거래에 따른 베타 추정 편의 보정과 Fama-MacBeth 단위위험가격 분해", "relevant": ["W2888028603"], "answerable": true, "factor": "defensive", "style": "term", "scope": "body"}
+{"qid": "q39", "query": "국민연금 배당압력을 저배당 사유 반대 의결권 행사 여부로 측정했을 때 투자효율성에 미치는 영향", "relevant": ["W2899649882"], "answerable": true, "factor": "dividend", "style": "term", "scope": "body"}
+{"qid": "q40", "query": "독일 HDAX에서 배당수익률 높은 그룹, 중간 그룹, 낮은 그룹의 연평균 총수익률이 각각 얼마였어?", "relevant": ["W1538753312"], "answerable": true, "factor": "dividend", "style": "casual", "scope": "body"}
+{"qid": "q41", "query": "말레이시아 정부 지분과 배당정책: 사외이사 과반·감사위원회 독립성·빅N 감사인 기준으로 지배구조를 재분류한 민감도 분석", "relevant": ["W3198281554"], "answerable": true, "factor": "governance", "style": "term", "scope": "body"}
+{"qid": "q42", "query": "자산운용사 말고 개별 펀드 단위로 보면 2017년에 주총 안건 반대표 비율이 몇 %였어?", "relevant": ["W2996843168"], "answerable": true, "factor": "governance", "style": "casual", "scope": "body"}
+{"qid": "q43", "query": "ESG 공시 점수와 주가 폭락위험: NCSKEW·DUVOL 측정치", "relevant": ["W3126950753"], "answerable": true, "factor": "governance", "style": "term", "scope": "body"}
+{"qid": "q44", "query": "QMJ 팩터를 Fama-French 5요인과 모멘텀 포함 6요인 모형으로 통제한 알파", "relevant": ["W3124476761", "W2313794014"], "answerable": true, "factor": "quality", "style": "term", "scope": "body"}
+{"qid": "q45", "query": "독일 주식 F스코어 연구에서 글로벌 금융위기 끝나고 가장 빠르게 오른 포트폴리오가 뭐였어?", "relevant": ["W3193829610"], "answerable": true, "factor": "quality", "style": "casual", "scope": "body"}
+{"qid": "q46", "query": "이익조정 정황 점수(ESCORE) 낮은 기업 사고 높은 기업 파는 전략, 연율로 치면 수익이 얼마야?", "relevant": ["W4220840803"], "answerable": true, "factor": "quality", "style": "casual", "scope": "body"}
+{"qid": "q47", "query": "짐바브웨 증시는 대형주가 위험조정 수익률이 더 높다던데 그 이유를 뭐라고 설명해?", "relevant": ["W2186748851"], "answerable": true, "factor": "size", "style": "casual", "scope": "body"}
+{"qid": "q48", "query": "카라치 증권거래소 3요인 모형 검증에서 하위 소형주 제외 기준과 최종 표본 기업 수", "relevant": ["W2136887132"], "answerable": true, "factor": "size", "style": "term", "scope": "body"}
+{"qid": "q49", "query": "소형주 효과를 만드는 종목들이 다음 기간에도 계속 그 효과를 주도해?", "relevant": ["W2257028954"], "answerable": true, "factor": "size", "style": "casual", "scope": "body"}
+{"qid": "q50", "query": "남아공 증시에서 배당수익률 높은 종목 중에 배당이 들쭉날쭉한 쪽이랑 안정적인 쪽, 어느 쪽 초과수익이 더 컸어?", "relevant": ["W2167426924"], "answerable": true, "factor": "dividend", "style": "casual", "scope": "body"}
+{"qid": "q51", "query": "중국 주식시장에서 부실위험 요인을 통제해도 장부가-시가(BM) 포트폴리오 알파가 남는가: BM의 부실위험 대리 여부", "relevant": ["W2769221999"], "answerable": true, "factor": "value", "style": "term", "scope": "body"}
+{"qid": "q52", "query": "미국 소형주에서 가치주가 글래머주보다 1969~2001년에 연평균 몇 %p 더 벌었어?", "relevant": ["W2104755878"], "answerable": true, "factor": "value", "style": "casual", "scope": "body"}
+{"qid": "q53", "query": "고유변동성이 높은 종목에서 모멘텀이 강한 현상의 하위기간(1965~1989, 1990~2002) 강건성", "relevant": ["W2101469116"], "answerable": true, "factor": "momentum", "style": "term", "scope": "body"}
+{"qid": "q54", "query": "태국 증시 소형주·가치주 연구에서 금융회사를 표본에서 빼지 않은 이유가 뭐야? 무위험수익률은 뭘 썼어?", "relevant": ["W2293138142"], "answerable": true, "factor": "size", "style": "casual", "scope": "body"}
+{"qid": "q55", "query": "프랑스·독일 기업의 배당 변경과 미래 이익 연구에서 중간배당 공시 건수와 표본 처리", "relevant": ["W2592970058"], "answerable": true, "factor": "dividend", "style": "term", "scope": "body"}
+{"qid": "q56", "query": "한국 상장사의 분기배당 도입 공시에 대한 주가 반응", "relevant": [], "answerable": false, "factor": "dividend", "style": "term", "scope": "none"}
+{"qid": "q57", "query": "배당소득 분리과세가 시행되면 고배당주 주가가 올라?", "relevant": [], "answerable": false, "factor": "dividend", "style": "casual", "scope": "none"}
+{"qid": "q58", "query": "차등의결권 주식을 발행한 기업의 기업가치 할인", "relevant": [], "answerable": false, "factor": "governance", "style": "term", "scope": "none"}
+{"qid": "q59", "query": "영문 공시 하는 회사에 외국인 투자가 늘고 주가도 올라?", "relevant": [], "answerable": false, "factor": "governance", "style": "casual", "scope": "none"}
+{"qid": "q60", "query": "지배주주 상속세 부담이 상장사 주가 저평가에 미치는 영향", "relevant": [], "answerable": false, "factor": "governance", "style": "term", "scope": "none"}
+{"qid": "q61", "query": "주식 리딩방에서 찍어준 종목 따라 사면 모멘텀처럼 계속 올라?", "relevant": [], "answerable": false, "factor": "momentum", "style": "casual", "scope": "none"}
+{"qid": "q62", "query": "게임사 신작 출시 전후의 주가 모멘텀", "relevant": [], "answerable": false, "factor": "momentum", "style": "term", "scope": "none"}
+{"qid": "q63", "query": "코스닥 바이오 소형주는 임상 결과 발표 전에 오르고 발표 후에 빠지는 패턴이 있어?", "relevant": [], "answerable": false, "factor": "size", "style": "casual", "scope": "none"}
+{"qid": "q64", "query": "스팩(SPAC) 합병 상장 소형주의 상장 후 장기 수익률", "relevant": [], "answerable": false, "factor": "size", "style": "term", "scope": "none"}
+{"qid": "q65", "query": "2차전지 업종의 고PER 프리미엄과 이후 주가수익률", "relevant": [], "answerable": false, "factor": "value", "style": "term", "scope": "none"}
+{"qid": "q66", "query": "웹툰·콘텐츠 같은 IP 회사는 PBR로 가치평가하면 안 맞는다던데 관련 연구 있어?", "relevant": [], "answerable": false, "factor": "value", "style": "casual", "scope": "none"}
+{"qid": "q67", "query": "외부감사인 교체 이후 발생액 품질 변화와 주가 반응", "relevant": [], "answerable": false, "factor": "quality", "style": "term", "scope": "none"}
+{"qid": "q68", "query": "직원 평점(잡플래닛) 높은 회사가 퀄리티 팩터처럼 초과수익 내?", "relevant": [], "answerable": false, "factor": "quality", "style": "casual", "scope": "none"}
+{"qid": "q69", "query": "저변동성 포트폴리오의 탄소집약도 노출과 기후 리스크", "relevant": [], "answerable": false, "factor": "defensive", "style": "term", "scope": "none"}
+{"qid": "q70", "query": "와인이나 명품 시계 같은 수집품을 저변동성 주식이랑 섞으면 포트폴리오 변동성 줄어?", "relevant": [], "answerable": false, "factor": "defensive", "style": "casual", "scope": "none"}

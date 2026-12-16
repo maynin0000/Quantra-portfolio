@@ -1,0 +1,90 @@
+version: "3.9"
+
+services:
+  django:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.django
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./backend/django_app:/app
+      - ./shared:/app/shared        # 공용 스키마 마운트
+    depends_on:
+      - postgres
+      - redis
+
+  fastapi:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.fastapi
+    ports:
+      - "8001:8001"
+    env_file: .env
+    environment:
+      CHROMA_HOST: chromadb
+      CHROMA_PORT: 8000
+      STRATEGY_BACKTEST_PATH: /workspace/data_pipeline/data/strategy_backtests.json
+      ETF_SNAPSHOT_PATH: /workspace/data_pipeline/data/etf_snapshot.json
+      # bge-m3 모델(약 2.3GB)을 볼륨에 받아 두어 재시작 때 다시 내려받지 않는다
+      HF_HOME: /models/hf
+    volumes:
+      - ./backend:/workspace/backend
+      - ./shared:/workspace/shared
+      - hf_models:/models/hf
+      - ./data_pipeline/data:/workspace/data_pipeline/data:ro
+    depends_on:
+      - postgres
+      - redis
+      - chromadb
+
+  pipeline:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.pipeline
+    env_file: .env
+    volumes:
+      - ./data_pipeline:/app
+      - ./shared:/app/shared        # 공용 스키마 마운트
+    depends_on:
+      - postgres
+      - redis
+
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB:       ${POSTGRES_DB}
+      POSTGRES_USER:     ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  chromadb:
+    image: chromadb/chroma:latest
+    ports:
+      - "8002:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./infrastructure/nginx/nginx.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - django
+      - fastapi
+
+volumes:
+  postgres_data:
+  chroma_data:
+  hf_models:
